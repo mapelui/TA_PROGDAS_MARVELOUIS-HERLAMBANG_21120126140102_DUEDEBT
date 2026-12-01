@@ -1,0 +1,26 @@
+{
+  "aktif": [
+    {
+      "nama": "Bu Dewi",
+      "nominal": 40000,
+      "pinjam": "2026-11-28",
+      "janji": "2026-12-01",
+      "ket": "Ambil Bayam"
+    },
+    {
+      "nama": "Bu Intan",
+      "nominal": 55000,
+      "pinjam": "2026-11-30",
+      "janji": "2026-12-02",
+      "ket": "Ambil kentang dan wortel"
+    },
+    {
+      "nama": "Bu Ida",
+      "nominal": 35000,
+      "pinjam": "2026-11-29",
+      "janji": "2026-12-03",
+      "ket": "Ambil jagung dan tempe"
+    }
+  ],
+  "riwayat": []
+}
