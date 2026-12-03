@@ -105,7 +105,7 @@ class PengelolaUtang:
             self.stack_riwayat.append(riwayat)
             return True
         return False
-
+     
     def undo_selesai(self) -> bool:
         # Pop dari Stack Riwayat untuk mengembalikan ke antrean aktif jika salah klik
         if len(self.stack_riwayat) > 0:
